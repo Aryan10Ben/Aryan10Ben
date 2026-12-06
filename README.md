@@ -88,6 +88,8 @@
 <td align="center"><a href="https://www.codechef.com/users/aryan10000"><img src="https://cdn.simpleicons.org/codechef/8B7355" width="48" height="48" alt="CodeChef"></a></td>
 </tr></table>
 
+<p align="center"><a href="https://github.com/Aryan10Ben/DSA"><strong>DSA Problem Solving</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Aryan10Ben/DSA/blob/main/docs/LEETCODE_ACTIVITY.md">LeetCode practice record</a></p>
+
 <div align="center">
 
 <picture>
